@@ -51,6 +51,7 @@ type Person struct {
 
 type Text struct {
 	Type string `xml:"type,attr"`
+	Base string `xml:"xml:base,attr,omitempty"`
 	Body string `xml:",chardata"`
 }
 

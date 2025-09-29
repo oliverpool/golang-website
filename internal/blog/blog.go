@@ -70,10 +70,12 @@ func atomFeed(site *web.Site) ([]byte, error) {
 			Updated:   atom.Time(date),
 			Summary: &atom.Text{
 				Type: "html",
+				Base: baseURL + url,
 				Body: html.EscapeString(summary),
 			},
 			Content: &atom.Text{
 				Type: "html",
+				Base: baseURL + url,
 				Body: string(content),
 			},
 			Author: &atom.Person{
